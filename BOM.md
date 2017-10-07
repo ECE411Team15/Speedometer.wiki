@@ -1,1 +1,1 @@
-Here is the [BOM](Speedometer/Bill of Material.xlsx) for the Speedometer program.
+Here is the [BOM](https://github.com/ECE411Team15/Speedometer/blob/master/Bill%20of%20Material.xlsx) for the Speedometer program.
