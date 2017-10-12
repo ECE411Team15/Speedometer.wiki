@@ -10,8 +10,10 @@ We mounted the sensor on a skateboard truck with a small neodymium magnet. We fo
 ![](https://raw.githubusercontent.com/ECE411Team15/Speedometer/master/sensor%20prototyping%20(3).jpg)
 The left boundary of the sensor.
  
+
 ![](https://raw.githubusercontent.com/ECE411Team15/Speedometer/master/sensor%20prototyping%20(2).jpg)
 The right boundary of the sensor.
+
 
 ![](https://raw.githubusercontent.com/ECE411Team15/Speedometer/master/sensor%20prototyping%20(4).jpg)
 Our prototyping setup.
