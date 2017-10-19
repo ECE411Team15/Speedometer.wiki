@@ -43,6 +43,10 @@ Our objective is to provide a battery powered device that will measure and displ
 •	Retail cost of device not to exceed $60
 •	Wheel sensor unit can be sold separately with differing cable lengths and mounting brackets (‘Bike Speedometer Kit’, ‘Skate Speedometer Kit’, etc)
 
+
+
+
+
 -- Begin must/should/bonus specs --
 
 ### MUST
