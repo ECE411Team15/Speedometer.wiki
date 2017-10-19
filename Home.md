@@ -1,4 +1,4 @@
-# Welcome to the Speedometer wiki!
+# Welcome to the Speed Demon wiki!
 
 ## Magnetic speedometer with display. Reads rotations per minute (rpm) using wheel-mounted magnet and Hall Effect sensor, outputs data on yet-to-be-determined visual display. Based on STM32F072 MCU.
 
