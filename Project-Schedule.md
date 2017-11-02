@@ -1,0 +1,1 @@
+A link has been provided to the .mpp file for our project. [Team 15 Project Schedule](https://github.com/ECE411Team15/Speedometer/blob/master/ECE411_project_schedule.mpp)
