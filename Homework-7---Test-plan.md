@@ -1,0 +1,1 @@
+[https://github.com/ECE411Team15/Speedometer/blob/master/Homework%207/Team15_test_plan.pdf](https://github.com/ECE411Team15/Speedometer/blob/master/Homework%207/Team15_test_plan.pdf)
